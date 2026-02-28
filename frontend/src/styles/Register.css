@@ -1,0 +1,74 @@
+/* Centrar el formulario en pantalla */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+}
+
+/* Tarjeta del formulario */
+.register-card {
+  background-color: #ffffff;
+  padding: 2.5rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Título */
+.register-card h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Campos de entrada */
+.register-card input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.register-card input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Botón */
+.register-card button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #007bff;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.register-card button:hover {
+  background-color: #0056b3;
+}
+
+/* Texto inferior */
+.register-card p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.register-card a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.register-card a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,142 @@
+.finalizar-compra-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  background: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.finalizar-compra-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.resumen-pedido {
+  margin-bottom: 30px;
+}
+
+.resumen-pedido h3 {
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 8px;
+  color: #3498db;
+  margin-bottom: 15px;
+}
+
+.producto-resumen {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 10px 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  transition: background-color 0.3s ease;
+}
+
+.producto-resumen:hover {
+  background-color: #e1f0ff;
+}
+
+.producto-resumen img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 15px;
+}
+
+.producto-resumen p {
+  flex: 1;
+  margin: 0 15px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #444;
+}
+
+.resumen-pedido h3:last-child {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.formulario-envio {
+  margin-bottom: 30px;
+}
+
+.formulario-envio h3 {
+  border-bottom: 2px solid #e67e22;
+  padding-bottom: 8px;
+  color: #e67e22;
+  margin-bottom: 15px;
+}
+
+.formulario-envio input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1.8px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.formulario-envio input:focus {
+  border-color: #e67e22;
+  outline: none;
+  box-shadow: 0 0 8px rgba(230, 126, 34, 0.5);
+}
+
+.metodo-pago {
+  margin-bottom: 30px;
+}
+
+.metodo-pago h3 {
+  border-bottom: 2px solid #27ae60;
+  padding-bottom: 8px;
+  color: #27ae60;
+  margin-bottom: 15px;
+}
+
+.metodo-pago select {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  border: 1.8px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.metodo-pago select:focus {
+  border-color: #27ae60;
+  outline: none;
+  box-shadow: 0 0 8px rgba(39, 174, 96, 0.5);
+}
+
+.confirmar-compra {
+  width: 100%;
+  padding: 15px;
+  background-color: #3498db;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.confirmar-compra:hover:not(:disabled) {
+  background-color: #2980b9;
+}
+
+.confirmar-compra:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
